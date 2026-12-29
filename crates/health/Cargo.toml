@@ -1,0 +1,12 @@
+[package]
+name = "health"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+# Yer istasyonunun ikizi: `sim-core`'dan yalnızca fizik modellerini alır. Simülasyonun durumunu
+# görmez; girdisi tasarım değerleri ve telemetridir.
+[dependencies]
+twin-protocol.workspace = true
+sim-core.workspace = true
+nalgebra = "0.35"

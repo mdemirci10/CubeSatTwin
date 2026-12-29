@@ -1,0 +1,20 @@
+[package]
+name = "fsw-rtems"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+fsw-core = { path = "../../crates/fsw-core" }
+twin-protocol = { path = "../../crates/twin-protocol" }
+
+[profile.release]
+panic = "abort"
+opt-level = 2
+debug = "line-tables-only"
+
+# Ana workspace'ten ayrı: hedefi aarch64-unknown-none.
+[workspace]

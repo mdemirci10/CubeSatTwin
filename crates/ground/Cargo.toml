@@ -1,0 +1,9 @@
+[package]
+name = "ground"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+# Bilinçli olarak yalnızca paketler: yer istasyonu simülasyonu ve gerçek durumu göremez.
+[dependencies]
+twin-protocol.workspace = true

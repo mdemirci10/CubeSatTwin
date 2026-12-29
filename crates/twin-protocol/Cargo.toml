@@ -1,0 +1,14 @@
+[package]
+name = "twin-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1", default-features = false, features = ["derive"] }
+postcard = { version = "1.2", default-features = false }
+cobs = { version = "0.5", default-features = false }
+crc = "3.4"
+# CCSDS uzay paketleri ve ECSS PUS-C başlıkları.
+spacepackets = { version = "0.19", default-features = false }
+arbitrary-int = { version = "2.2", default-features = false }

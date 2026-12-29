@@ -1,0 +1,6 @@
+[build]
+target = "aarch64-unknown-none"
+target-dir = "build/cargo"
+
+[target.aarch64-unknown-none]
+rustflags = ["-Ctarget-cpu=cortex-a72"]

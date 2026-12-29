@@ -1,0 +1,9 @@
+[package]
+name = "fsw-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+twin-protocol.workspace = true
+libm = "0.2"

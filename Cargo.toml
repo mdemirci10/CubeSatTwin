@@ -1,0 +1,25 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+# Farklı hedefe (aarch64-unknown-none) derlenir; RTEMS kurulu olmayanları etkilemesin.
+exclude = ["fsw/rtems"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+twin-protocol = { path = "crates/twin-protocol" }
+fsw-core = { path = "crates/fsw-core" }
+sim-core = { path = "crates/sim-core" }
+ground = { path = "crates/ground" }
+health = { path = "crates/health" }
+twin-runner = { path = "crates/twin-runner" }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
